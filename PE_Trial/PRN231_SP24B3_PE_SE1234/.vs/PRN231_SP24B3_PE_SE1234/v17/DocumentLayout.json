@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\pe_trial\\prn231_sp24b3_pe_se1234\\prn231_sp24b3_pe_se1234\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|solutionrelative:prn231_sp24b3_pe_se1234\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\pe_trial\\prn231_sp24b3_pe_se1234\\prn231_sp24b3_pe_se1234\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|solutionrelative:prn231_sp24b3_pe_se1234\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\pe_trial\\prn231_sp24b3_pe_se1234\\prn231_sp24b3_pe_se1234\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16762C87-2B22-444E-8E1E-0E26F8211198}|PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234.csproj|solutionrelative:prn231_sp24b3_pe_se1234\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD68E2E4-629B-49B1-81DA-0973AB2130A0}|Repositories\\Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\pe_trial\\prn231_sp24b3_pe_se1234\\repositories\\models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD68E2E4-629B-49B1-81DA-0973AB2130A0}|Repositories\\Repositories.csproj|solutionrelative:repositories\\models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:332826238:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1525814930:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\appsettings.json",
+              "RelativeDocumentMoniker": "PRN231_SP24B3_PE_SE1234\\appsettings.json",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\appsettings.json",
+              "RelativeToolTip": "PRN231_SP24B3_PE_SE1234\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T01:29:53.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "PRN231_SP24B3_PE_SE1234\\Controllers\\AccountsController.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "PRN231_SP24B3_PE_SE1234\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:28:12.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SongsController.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\Controllers\\SongsController.cs",
+              "RelativeDocumentMoniker": "PRN231_SP24B3_PE_SE1234\\Controllers\\SongsController.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\PRN231_SP24B3_PE_SE1234\\Controllers\\SongsController.cs",
+              "RelativeToolTip": "PRN231_SP24B3_PE_SE1234\\Controllers\\SongsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:14:50.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Song.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\Repositories\\Models\\Song.cs",
+              "RelativeDocumentMoniker": "Repositories\\Models\\Song.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\PE_Trial\\PRN231_SP24B3_PE_SE1234\\Repositories\\Models\\Song.cs",
+              "RelativeToolTip": "Repositories\\Models\\Song.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T08:34:42.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 192,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\bin\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.deps.json
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\bin\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.dll
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\bin\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.pdb
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\bin\Debug\net8.0\PRN232.Lab1.CoffeeStore.Data.dll
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\bin\Debug\net8.0\PRN232.Lab1.CoffeeStore.Data.pdb
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.csproj.AssemblyReference.cache
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.AssemblyInfoInputs.cache
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.AssemblyInfo.cs
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.csproj.CoreCompileInputs.cache
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.L.622C854E.Up2Date
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.dll
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\refint\PRN232.Lab1.CoffeeStore.Services.dll
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\PRN232.Lab1.CoffeeStore.Services.pdb
+D:\FilesAndData\Edu\FPTU\VIII_FA25\PRN232\Labs\Lab1\PRN232.Lab1.CoffeeStore\PRN232.Lab1.CoffeeStore.Services\obj\Debug\net8.0\ref\PRN232.Lab1.CoffeeStore.Services.dll

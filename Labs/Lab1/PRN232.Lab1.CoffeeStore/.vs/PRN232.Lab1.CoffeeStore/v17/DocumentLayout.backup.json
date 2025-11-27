@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.data\\dbcontext\\coffeestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|solutionrelative:prn232.lab1.coffeestore.data\\dbcontext\\coffeestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\models\\requestmodel\\menurequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\models\\requestmodel\\menurequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\models\\responsemodel\\menuresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\models\\responsemodel\\menuresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.data\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|solutionrelative:prn232.lab1.coffeestore.data\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E99520B3-8FEE-421B-903C-7FDFD0218E40}|PRN232.Lab1.CoffeeStore.Data\\PRN232.Lab1.CoffeeStore.Data.csproj|solutionrelative:prn232.lab1.coffeestore.data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\models\\responsemodel\\productresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\models\\responsemodel\\productresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab1\\prn232.lab1.coffeestore\\prn232.lab1.coffeestore.api\\models\\requestmodel\\productrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC01AC28-17CE-4FBF-B6D5-9F296F6889B4}|PRN232.Lab1.CoffeeStore.API\\PRN232.Lab1.CoffeeStore.API.csproj|solutionrelative:prn232.lab1.coffeestore.api\\models\\requestmodel\\productrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CoffeeStoreDbContext.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\DBContext\\CoffeeStoreDbContext.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.Data\\DBContext\\CoffeeStoreDbContext.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\DBContext\\CoffeeStoreDbContext.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.Data\\DBContext\\CoffeeStoreDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:29:36.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenusController.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Controllers\\MenusController.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Controllers\\MenusController.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Controllers\\MenusController.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Controllers\\MenusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T00:30:19.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuRequestModel.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\MenuRequestModel.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\MenuRequestModel.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\MenuRequestModel.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\MenuRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T00:43:37.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T00:30:20.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuResponseModel.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\MenuResponseModel.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\MenuResponseModel.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\MenuResponseModel.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\MenuResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:58:10.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\MenuRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.Data\\MenuRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\MenuRepository.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.Data\\MenuRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T02:57:23.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.Data\\ProductRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.Data\\ProductRepository.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.Data\\ProductRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T02:12:46.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductResponseModel.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\ProductResponseModel.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\ProductResponseModel.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\ProductResponseModel.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Models\\ResponseModel\\ProductResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:58:04.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T01:33:39.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-16T01:27:32.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\appsettings.json",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\appsettings.json",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\appsettings.json",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T01:27:53.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\launchSettings.json",
+              "RelativeDocumentMoniker": "launchSettings.json",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\launchSettings.json",
+              "RelativeToolTip": "launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T01:33:31.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Dockerfile",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Dockerfile",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Dockerfile",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Dockerfile",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-16T01:29:03.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductRequestModel.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\ProductRequestModel.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\ProductRequestModel.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab1\\PRN232.Lab1.CoffeeStore\\PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\ProductRequestModel.cs",
+              "RelativeToolTip": "PRN232.Lab1.CoffeeStore.API\\Models\\RequestModel\\ProductRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T00:43:54.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

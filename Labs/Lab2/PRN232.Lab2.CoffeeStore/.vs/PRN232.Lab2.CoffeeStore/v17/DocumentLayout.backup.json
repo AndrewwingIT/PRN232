@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|d:\\filesanddata\\edu\\fptu\\viii_fa25\\prn232\\labs\\lab2\\prn232.lab2.coffeestore\\prn232.lab2.coffeestore.repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93806619-5A0B-4575-8235-E747326B2016}|PRN232.Lab2.CoffeeStore.Repositories\\PRN232.Lab2.CoffeeStore.Repositories.csproj|solutionrelative:prn232.lab2.coffeestore.repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:34:31.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOrderDetailRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderDetailRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderDetailRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderDetailRepository.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderDetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:34:25.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IPaymentRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IPaymentRepository.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:34:24.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:34:23.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:26:21.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "D:\\FilesAndData\\Edu\\FPTU\\VIII_FA25\\PRN232\\Labs\\Lab2\\PRN232.Lab2.CoffeeStore\\PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "PRN232.Lab2.CoffeeStore.Repositories\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:30:10.532Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
